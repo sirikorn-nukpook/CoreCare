@@ -96,6 +96,4 @@ CoreCare was developed as an academic HCI team project at SIIT, Thammasat Univer
 
 No clinical effectiveness, usability metrics, or production implementation are claimed.
 
-## Privacy and sharing
-
-The Figma prototype includes sample-style patient and clinical content. Before publishing this repository or its design links, verify that all patient-related information is fictional or appropriately anonymized, remove identifying details where needed, confirm the team's permission to share, and use view-only access. Interview recordings are not included in this repository.
+All patient data shown in this prototype is fictional and used for academic demonstration purposes only.
